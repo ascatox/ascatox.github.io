@@ -10,7 +10,13 @@ tags:
 - ADHD
 - Education
 ---
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ascatox/Passo/main/apps/web/public/passo.svg"
+       alt="Passo"
+       width="120"
+       height="120"
+       style="display:block; margin:24px auto; box-shadow:none;">
+</p>
 «Papà, mi ascolti mentre ripeto?»
 
 È una delle richieste che mi fanno più piacere. Per qualche minuto posso mettere via il telefono, sedermi e farmi raccontare come ha fatto Ottaviano a diventare Augusto.
