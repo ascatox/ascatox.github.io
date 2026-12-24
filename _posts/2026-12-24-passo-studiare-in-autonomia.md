@@ -1,5 +1,5 @@
 ────────
-
+https://github.com/ascatox/ascatox.github.io/blob/HEAD/_posts/2026-12-24-passo-studiare-in-autonomia.md
 layout: post title: “Mi ascolti mentre ripeto? Perché ho creato Passo” description: “Passo aiuta ragazzi e ragazze a organizzare i compiti, superare un blocco e riprendere a studiare. Il progetto di un papà che scrive software.” lang: it
 
 «Papà, mi ascolti mentre ripeto?»
